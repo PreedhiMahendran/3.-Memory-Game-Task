@@ -37,14 +37,14 @@ A classic Memory Card Game built using HTML, CSS, and JavaScript.
 
 1. Clone the repository:
 ```bash
-git clone 
+git clone https://github.com/PreedhiMahendran/3.-Memory-Game-Task
 ```
 2. Open index.html in your browser
 3. Start playing!
 
 ## Demo
 
-[Live Demo]()
+[Live Demo](https://memorygame3dom.netlify.app/)
 
 ## License
 
